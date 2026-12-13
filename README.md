@@ -35,6 +35,20 @@ They're served over Pages too, for example
 `https://maierwalter.github.io/northstar-wealth-releases/screenshots/dashboard-dark.png`.
 To retake them, run `pnpm build && node tools/screenshots/capture.mjs <dir>` in the main project.
 
+## Online demo
+
+`demo/` is a static, read-only build of the app with the demo household, served at
+`https://maierwalter.github.io/northstar-wealth-releases/demo/`. It replays answers recorded from a
+real server, so it needs no backend. To embed it:
+
+```html
+<iframe src="https://maierwalter.github.io/northstar-wealth-releases/demo/"
+        title="Northstar Wealth demo" width="100%" height="800" loading="lazy"></iframe>
+```
+
+To rebuild it, run `pnpm build && node tools/demo/build.mjs <dir>` in the main project and replace
+`demo/` with the output.
+
 ## Update manifests
 
 The app reads these files over GitHub Pages:
