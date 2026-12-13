@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0-beta.1",
+  "notes": "## 0.2.0-beta.1 (2026-12-13)\n\n### Features\n\n- **fx:** Never wait on BNR and keep working offline\n- **security:** Allow only same-origin content in the browser\n- **fx:** Show the rate's source and age, never as an error\n- **vault:** Back up before upgrades and roll back failed ones\n- **vault:** Explain read-only mode and data from a newer version\n- **desktop:** Run the server as a sidecar of the desktop shell\n- **desktop:** Add the tauri shell with a bundled node sidecar\n- **desktop:** Check for and install updates by channel\n\n### Fixes\n\n- **server:** Send the launch cookie on the splash redirect\n- **desktop:** Find pnpm on windows when staging the sidecar\n- **desktop:** Unpack node with the windows tar when staging the sidecar\n- **desktop:** Build the macos update bundle",
+  "pub_date": "2026-12-13T15:17:07Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZmlkdHJHQW1vcmFNK2hmOHZwZ0pDL1QrdmJoWHVsOENqeit2QXAvMk1vYUR1dWdGQ0FabW5PRnFWR1l5WGJpZkwrNUZoK1lmdUMxYWpLQ1NUSlVHd29ZYlJCbHBoVlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0Nzg2CWZpbGU6Tm9ydGhzdGFyIFdlYWx0aF8wLjIuMC1iZXRhLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wLWJldGEuMQo3Ykg0WldXVkp3M3Q2RkZQYjZpNnp5dEg5MUtYZ1VLdmFQdTRQWkxBTFlPRGpvNXhwTFhBOHZhb2JxMXZ6TnB1dmdGUFRVZXkvSjB6OHc2cXp6eFREdz09Cg==",
+      "url": "https://github.com/maierwalter/northstar-wealth-releases/releases/download/v0.2.0-beta.1/Northstar-Wealth_0.2.0-beta.1_windows-x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZmlkdHJHQW1vcmFkbm5abFJjNnhvTGlYNUZQam1wNXJFR0dTREx0cGRnRTUyelE5K2hUVGhnL20yNjBVcXRUQXY3QUZWUVdZaS9pMHFzZXhCVzVMeUE1Zy9xQWJrVEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0MzA1CWZpbGU6Tm9ydGhzdGFyIFdlYWx0aC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAtYmV0YS4xCkVpMjhVWGdOZGhIQmw1ZktRYVU1TlV3alpielY5dnI0bWxRSG8wby9CVFJVcWRQeHdEb21zSHorZUs4NWN4SWNLQy91aWJNemQzTVptcVFGNDkyNkN3PT0K",
+      "url": "https://github.com/maierwalter/northstar-wealth-releases/releases/download/v0.2.0-beta.1/Northstar-Wealth_0.2.0-beta.1_macos-arm64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZmlkdHJHQW1vclZ0WE5Kd1o4c3g4b0NabnVtaS9oNVZJZEkyM1l2dUJtZ0pEZkNmSWlMQ3M4T0ZzTmNBdjFHNFl6d1BZVkFpWVdRUzRBZXc1SlJtQUgvSUJlelNiU1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0OTYyCWZpbGU6Tm9ydGhzdGFyIFdlYWx0aC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAtYmV0YS4xCmFsWDFFWmhGbE5ZY2pZQ2ZVZHdWeDNCV3VudklxZzM3dmUzY2dLekJhL25mR1ZuT3JvUTY0QWlxREowdldQQ2lLeVlDOXBlSUl0L3dGZ0VkWWFGbURnPT0K",
+      "url": "https://github.com/maierwalter/northstar-wealth-releases/releases/download/v0.2.0-beta.1/Northstar-Wealth_0.2.0-beta.1_macos-x64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZmlkdHJHQW1vcmJIWlIxK0sxa0ZsS2xTMlZNQ0R2UjFqeFEwV1ltd2NlYlV3WHcxckc2L05oNzd3ZEE2YU1NdTJTanByVWpUMDZRT2dqYk03TG9QcXlaa2V3a2hwYWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NjgzCWZpbGU6Tm9ydGhzdGFyIFdlYWx0aF8wLjIuMC1iZXRhLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuMC1iZXRhLjEKR1FCOGFxZUplRHBVK1Z6TCtvWHVyUXcxTGZ3Q3R6cyt1U1VNaHluc1l2V0h6cHN1c3YvYTRzWERrM0R4cFVNNkVYOGU1N2pZT3AzVjdib0Vhc3dJQnc9PQo=",
+      "url": "https://github.com/maierwalter/northstar-wealth-releases/releases/download/v0.2.0-beta.1/Northstar-Wealth_0.2.0-beta.1_linux-x86_64.AppImage"
+    }
+  }
+}
