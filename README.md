@@ -20,6 +20,21 @@ Betas are marked *Pre-release*. After you install the app, it updates itself: se
 The installers aren't signed with an Apple or Microsoft developer certificate yet, so Windows
 SmartScreen or macOS Gatekeeper may warn you the first time you open the app.
 
+## Screenshots
+
+`screenshots/` holds pictures of the app for the website, taken with the built-in demo
+household (no real data). Each page comes in `-light.png` and `-dark.png`, 2880×1800
+(1440×900 at 2×):
+
+`dashboard`, `projections`, `goals`, `loans`, `pensions`, `cash-flow`, `check-ins`,
+`crisis-test`, `warnings`, plus `create-vault-light.png`, the first screen a new user sees.
+
+![Dashboard](screenshots/dashboard-light.png)
+
+They're served over Pages too, for example
+`https://maierwalter.github.io/northstar-wealth-releases/screenshots/dashboard-dark.png`.
+To retake them, run `pnpm build && node tools/screenshots/capture.mjs <dir>` in the main project.
+
 ## Update manifests
 
 The app reads these files over GitHub Pages:
